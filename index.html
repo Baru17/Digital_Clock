@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock & Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="logo">⏱️ Digital Clock</h1>
+            <p class="subtitle">Live Clock & Countdown Timer</p>
+        </header>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="clock">🕐 Live Clock</button>
+            <button class="tab-btn" data-tab="countdown">⏳ Countdown</button>
+        </div>
+
+        <!-- Live Clock Section -->
+        <section class="section clock-section active" id="clock">
+            <div class="date-display" id="dateDisplay"></div>
+            <div class="time-display-wrapper">
+                <div class="time-display" id="timeDisplay">00:00:00</div>
+            </div>
+            <div class="greeting" id="greeting"></div>
+        </section>
+
+        <!-- Countdown Timer Section -->
+        <section class="section countdown-section" id="countdown">
+            <div class="countdown-display">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+
+            <div class="target-display">
+                Countdown to: <span id="targetDateTime">Select a date & time</span>
+            </div>
+
+            <div class="input-group">
+                <label for="dateTimePicker">Select Date &amp; Time:</label>
+                <input type="datetime-local" id="dateTimePicker" />
+            </div>
+
+            <div class="controls">
+                <button class="btn btn-start" id="startBtn">▶ Start</button>
+                <button class="btn btn-pause" id="pauseBtn" disabled>⏸ Pause</button>
+                <button class="btn btn-reset" id="resetBtn" disabled>↺ Reset</button>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
